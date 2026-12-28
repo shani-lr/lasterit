@@ -1,0 +1,22 @@
+:root { color-scheme: light dark; --bg:#faf9f7; --text:#2b2b2d; --muted:#66666b; --line:#dedcd8; --draft:#ffe9a8; --draft-text:#4a3800; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1b1b1d; --text:#ececee; --muted:#a5a5ab; --line:#3a3a3c; --draft:#5b4700; --draft-text:#ffeebf; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+header, main, footer { max-width:42rem; margin:0 auto; padding:0 1.25rem; }
+header { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1.25rem; padding-top:1.5rem; }
+.brand { display:flex; align-items:center; gap:.6rem; margin-right:auto; font-weight:650; text-decoration:none; }
+.brand img { width:36px; height:36px; }
+a { color:inherit; text-underline-offset:.2em; }
+h1 { font-size:2rem; line-height:1.2; margin:2.5rem 0 .5rem; text-wrap:balance; }
+h2 { font-size:1.25rem; line-height:1.3; margin:2.5rem 0 .5rem; }
+h3 { font-size:1.05rem; margin:1.75rem 0 .25rem; }
+p, ul, ol { margin:.5rem 0 1rem; }
+ul, ol { padding-left:1.25rem; }
+li { margin:.35rem 0; }
+.muted, footer { color:var(--muted); font-size:.95rem; }
+.table { overflow-x:auto; margin:1rem 0; }
+table { width:100%; border-collapse:collapse; font-size:.95rem; }
+th, td { text-align:left; vertical-align:top; padding:.6rem .75rem .6rem 0; border-bottom:1px solid var(--line); }
+footer { margin-top:3rem; padding-top:1rem; padding-bottom:2.5rem; border-top:1px solid var(--line); }
+/* Marks text that must be filled in before the site goes online. */
+mark { background:var(--draft); color:var(--draft-text); padding:.05em .3em; border-radius:3px; }
